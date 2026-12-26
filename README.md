@@ -12,7 +12,13 @@
   University of Science, VNU-HCM (HCMUS) &nbsp;|&nbsp; Vietnam
 </p>
 
----
+
+
+<p align="center">
+  <img src="./assets/ellen-joe.gif" width="500" alt="Ellen Joe GIF" />
+</p>
+
+
 
 ## About me
 
